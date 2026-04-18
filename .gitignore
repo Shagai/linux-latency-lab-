@@ -1,0 +1,26 @@
+# Generated benchmark output and rollback snapshots
+artifacts/
+state/
+
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# Editor and OS noise
+.codex
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
